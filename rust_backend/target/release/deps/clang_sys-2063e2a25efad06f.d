@@ -1,0 +1,14 @@
+C:\Users\slava\Desktop\HFT\rust_backend\target\release\deps\clang_sys-2063e2a25efad06f.d: C:\Users\slava\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\lib.rs C:\Users\slava\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\support.rs C:\Users\slava\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\link.rs C:\Users\slava\Desktop\HFT\rust_backend\target\release\build\clang-sys-7cf65289daf7582f\out/macros.rs C:\Users\slava\Desktop\HFT\rust_backend\target\release\build\clang-sys-7cf65289daf7582f\out/common.rs C:\Users\slava\Desktop\HFT\rust_backend\target\release\build\clang-sys-7cf65289daf7582f\out/dynamic.rs
+
+C:\Users\slava\Desktop\HFT\rust_backend\target\release\deps\libclang_sys-2063e2a25efad06f.rlib: C:\Users\slava\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\lib.rs C:\Users\slava\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\support.rs C:\Users\slava\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\link.rs C:\Users\slava\Desktop\HFT\rust_backend\target\release\build\clang-sys-7cf65289daf7582f\out/macros.rs C:\Users\slava\Desktop\HFT\rust_backend\target\release\build\clang-sys-7cf65289daf7582f\out/common.rs C:\Users\slava\Desktop\HFT\rust_backend\target\release\build\clang-sys-7cf65289daf7582f\out/dynamic.rs
+
+C:\Users\slava\Desktop\HFT\rust_backend\target\release\deps\libclang_sys-2063e2a25efad06f.rmeta: C:\Users\slava\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\lib.rs C:\Users\slava\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\support.rs C:\Users\slava\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\link.rs C:\Users\slava\Desktop\HFT\rust_backend\target\release\build\clang-sys-7cf65289daf7582f\out/macros.rs C:\Users\slava\Desktop\HFT\rust_backend\target\release\build\clang-sys-7cf65289daf7582f\out/common.rs C:\Users\slava\Desktop\HFT\rust_backend\target\release\build\clang-sys-7cf65289daf7582f\out/dynamic.rs
+
+C:\Users\slava\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\lib.rs:
+C:\Users\slava\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\support.rs:
+C:\Users\slava\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\clang-sys-1.8.1\src\link.rs:
+C:\Users\slava\Desktop\HFT\rust_backend\target\release\build\clang-sys-7cf65289daf7582f\out/macros.rs:
+C:\Users\slava\Desktop\HFT\rust_backend\target\release\build\clang-sys-7cf65289daf7582f\out/common.rs:
+C:\Users\slava\Desktop\HFT\rust_backend\target\release\build\clang-sys-7cf65289daf7582f\out/dynamic.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\slava\\Desktop\\HFT\\rust_backend\\target\\release\\build\\clang-sys-7cf65289daf7582f\\out

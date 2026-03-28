@@ -1,0 +1,2 @@
+fn(axum::extract::ws::WebSocket, axum::extract::State<Arc<AppState>>) -> impl futures_util::Future<Output = Result<(), axum::Error>> {ws_handler}
+fn(axum::extract::ws::WebSocket, axum::extract::State<Arc<AppState>>) -> impl futures_util::Future<Output = Result<(), axum::Error>> {ws_handler}: Handler<_, _>

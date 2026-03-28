@@ -1,0 +1,7 @@
+C:\Users\slava\Desktop\HFT\rust_backend\target\debug\deps\scopeguard-6050cda6cc760747.d: C:\Users\slava\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scopeguard-1.2.0\src\lib.rs
+
+C:\Users\slava\Desktop\HFT\rust_backend\target\debug\deps\libscopeguard-6050cda6cc760747.rlib: C:\Users\slava\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scopeguard-1.2.0\src\lib.rs
+
+C:\Users\slava\Desktop\HFT\rust_backend\target\debug\deps\libscopeguard-6050cda6cc760747.rmeta: C:\Users\slava\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scopeguard-1.2.0\src\lib.rs
+
+C:\Users\slava\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\scopeguard-1.2.0\src\lib.rs:
